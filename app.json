@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "SplitSmart",
-    "slug": "splitsmart",
+    "slug": "ja1n-aman",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "splitsmart",
@@ -16,6 +16,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.ja1naman.splitsmart",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -30,6 +31,12 @@
     "plugins": [
       "@react-native-google-signin/google-signin",
       "expo-secure-store"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4153d234-53c6-4537-9ffe-086a30fa236a"
+      }
+    },
+    "owner": "ja1n-aman"
   }
 }
